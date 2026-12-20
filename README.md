@@ -4,6 +4,21 @@
 
 A Next.js landing page that guides homeowners from roofing service options to an estimate request form.
 
+[**Live preview ↗**](https://mohitdevbd.github.io/mohitdevbd/roofing-services/) &nbsp; · &nbsp; [**Case study**](https://mohitdevbd.github.io/mohitdevbd/roofing-services/case/) &nbsp; · &nbsp; [All projects](https://mohitdevbd.github.io/mohitdevbd/)
+
+[![Roofing Services — desktop and mobile screenshots](https://raw.githubusercontent.com/mohitdevbd/mohitdevbd/47fb55887fa94fe7d5e511b644cbcfc7dd968c1a/docs/screens/roofing-services.jpg)](https://mohitdevbd.github.io/mohitdevbd/roofing-services/)
+
+## Case study · Helping a homeowner request an estimate
+
+**The challenge**  
+A homeowner comparing repair and replacement options needs a clear route from a service description to a quote request.
+
+**Design decisions**  
+I grouped the services into cards and placed estimate actions along the same page. The form provides a concrete end point for the browsing flow.
+
+**What you can verify**  
+Choose a service and reach the estimate form on a phone-sized screen. This walkthrough covers inquiry design only and does not schedule real work.
+
 ## Review the estimate flow
 
 1. Start at the main call to action and browse the roofing service cards.
